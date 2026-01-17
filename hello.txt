@@ -1,2 +1,3 @@
 Hello Git
 Git is cool isn't it?
+Learning git day 2
